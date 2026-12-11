@@ -37,7 +37,13 @@ Your data stays on your phone. No account, no ads, no subscription.
 ## Screenshots
 
 <p align="center">
-  <img src="screenshots/preview.png" alt="Daydial screenshots: morning welcome, light and dark mode, streak celebration, grace day, journal, tasks, and a note from Joshua">
+  <img src="screenshots/01-dial-in-daily.png" width="200" alt="Morning welcome: Dial in, daily">
+  <img src="screenshots/02-light-or-dark.png" width="200" alt="Light and dark mode">
+  <img src="screenshots/03-streak.png" width="200" alt="Streak celebration">
+  <img src="screenshots/04-grace-day.png" width="200" alt="Grace day">
+  <img src="screenshots/05-journal.png" width="200" alt="Journal">
+  <img src="screenshots/06-tasks.png" width="200" alt="Tasks">
+  <img src="screenshots/07-built-for-you.png" width="200" alt="A note from Joshua">
 </p>
 
 ## How to install
