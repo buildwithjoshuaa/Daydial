@@ -84,6 +84,6 @@ Found a bug or have an idea? [Open an issue](https://github.com/buildwithjoshuaa
 
 <div align="center">
 
-Made by [Just Joshua](https://www.behance.net/joshuaoisemaye) · Benin City, Nigeria
+Made by [Just Joshua](https://www.behance.net/joshuaoisemaye) · Nigeria
 
 </div>
